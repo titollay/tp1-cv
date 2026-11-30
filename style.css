@@ -1,0 +1,25 @@
+* {
+  box-sizing: 0;
+  margin: 0;
+}
+
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: solid 3px black;
+}
+.titre {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+header {
+  background-color: rgba(255, 166, 0, 0.342);
+  padding: 1rem;
+}
+li {
+  list-style: square;
+}
+main {
+  padding: 1rem;
+}
