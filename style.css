@@ -163,7 +163,10 @@ a:hover {
 .formation__item time {
     font-weight: bold;
 }
-
+.formation__item,
+.experiences__item {
+    border-left: 3px solid var(--couleur-bordure);
+}
 /* =========================
    8. EXPERIENCES
 ========================= */
