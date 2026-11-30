@@ -1,7 +1,5 @@
 
-/* =========================
-   1. RESET
-========================= */
+
 
 * {
     box-sizing: border-box;
@@ -9,12 +7,10 @@
     padding: 0;
 }
 
-/* =========================
-   2. VARIABLES
-========================= */
+
 
 :root {
-    /* Couleurs */
+
     --couleur-principale: #333333;
     --couleur-secondaire: #777777;
     --couleur-fond: #f5f5f5;
@@ -24,20 +20,25 @@
     --couleur-sidebar: #eaeaea;
     --couleur-titre: #e5e5e5;
     --couleur-ombre: rgba(0, 0, 0, 0.08);
-
-    /* Espacements */
     --espace-petit: 0.5rem;
     --espace-moyen: 1rem;
     --espace-grand: 1.5rem;
     --espace-section: 2rem;
-
-    /* Arrondis */
     --arrondi: 0.25rem;
 }
+:root[data-theme="dark"] {
+    --couleur-principale: #f1f1f1;
+    --couleur-secondaire: #bdbdbd;
+    --couleur-fond: #222222;
+    --couleur-blanc: #333333;
+    --couleur-texte: #eeeeee;
+    --couleur-bordure: #555555;
+    --couleur-sidebar: #3a3a3a;
+    --couleur-titre: #444444;
+    --couleur-ombre: rgba(0, 0, 0, 0.3);
+}
 
-/* =========================
-   3. GENERAL
-========================= */
+
 
 body {
     font-family: sans-serif;
@@ -46,7 +47,25 @@ body {
     line-height: 1.6;
     padding: var(--espace-moyen);
 }
+/**
+ * Bouton de thème
+ */
+.cv__theme-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-petit);
+    margin: var(--espace-moyen) auto;
+    padding: var(--espace-petit) var(--espace-moyen);
+    background-color: var(--couleur-principale);
+    color: var(--couleur-blanc);
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi);
+    cursor: pointer;
+}
 
+.cv__theme-btn:hover {
+    opacity: 0.8;
+}
 .cv {
     max-width: 60rem;
     margin: 0 auto;
@@ -55,10 +74,6 @@ body {
     overflow: hidden;
     box-shadow: 0 4px 15px var(--couleur-ombre);
 }
-
-/* =========================
-   4. HEADER
-========================= */
 
 .cv__entete {
     display: flex;
@@ -90,10 +105,6 @@ body {
     font-weight: bold;
 }
 
-/* =========================
-   5. NAVIGATION
-========================= */
-
 .cv__navigation {
     padding: var(--espace-moyen);
     border-bottom: 1px solid var(--couleur-bordure);
@@ -115,10 +126,6 @@ a {
 a:hover {
     text-decoration: underline;
 }
-
-/* =========================
-   6. MAIN CONTENT
-========================= */
 
 .cv__contenu {
     display: grid;
@@ -150,10 +157,6 @@ a:hover {
     margin-bottom: var(--espace-petit);
 }
 
-/* =========================
-   7. FORMATION
-========================= */
-
 .formation__item {
     margin-bottom: var(--espace-grand);
     padding-left: var(--espace-moyen);
@@ -167,9 +170,6 @@ a:hover {
 .experiences__item {
     border-left: 3px solid var(--couleur-bordure);
 }
-/* =========================
-   8. EXPERIENCES
-========================= */
 
 .experiences__item {
     margin-bottom: var(--espace-grand);
@@ -181,10 +181,6 @@ a:hover {
     padding-left: var(--espace-grand);
     margin-bottom: var(--espace-petit);
 }
-
-/* =========================
-   9. COMPETENCES
-========================= */
 
 .competences__liste {
     display: flex;
@@ -202,17 +198,9 @@ a:hover {
     font-size: 0.9rem;
 }
 
-/* =========================
-   10. LANGUES
-========================= */
-
 .langues ul {
     padding-left: var(--espace-grand);
 }
-
-/* =========================
-   11. FOOTER
-========================= */
 
 .cv__footer {
      background-color: var(--couleur-sidebar);
@@ -233,18 +221,10 @@ a:hover {
     color: var(--couleur-secondaire);
 }
 
-/* =========================
-   12. ACCESSIBILITE
-========================= */
-
 :focus-visible {
     outline: 3px solid var(--couleur-secondaire);
     outline-offset: 4px;
 }
-
-/* =========================
-   13. RESPONSIVE DESIGN
-========================= */
 
 @media (min-width: 768px) {
 

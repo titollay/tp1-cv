@@ -27,6 +27,10 @@
                 <p class="cv__titre">Développeur Informatique</p>
                 <p>Développement Digital - Option Web Full Stack</p>
             </div>
+            <button class="cv__theme-btn" type="button" id="theme-toggle"
+        aria-pressed="false">
+        <span class="theme-icon">🌙</span>
+        </button>
         </header>
 
         <nav class="cv__navigation" aria-label="Coordonnées">
@@ -180,5 +184,45 @@
         </footer>
 
     </div>
+    <script>
+    const themeButton = document.querySelector("#theme-toggle");
+
+    // Récupérer le thème enregistré
+    const savedTheme = localStorage.getItem("theme");
+
+    if (savedTheme === "dark") {
+        document.documentElement.dataset.theme = "dark";
+    }
+
+    // Mettre à jour le bouton
+    function updateButton() {
+        const isDark =
+            document.documentElement.dataset.theme === "dark";
+
+        themeButton.textContent = isDark
+            ? "☀️ Thème clair"
+            : "🌙 Thème sombre";
+
+        themeButton.setAttribute("aria-pressed", isDark);
+    }
+
+    updateButton();
+
+    // Changer le thème
+    themeButton.addEventListener("click", function () {
+        const isDark =
+            document.documentElement.dataset.theme === "dark";
+
+        if (isDark) {
+            delete document.documentElement.dataset.theme;
+            localStorage.setItem("theme", "light");
+        } else {
+            document.documentElement.dataset.theme = "dark";
+            localStorage.setItem("theme", "dark");
+        }
+
+        updateButton();
+    });
+</script>
 </body>
 </html>
