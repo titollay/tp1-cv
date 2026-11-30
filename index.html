@@ -1,89 +1,177 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <title>Taha Allay</title>
-  </head>
-  <body>
-    <header>
-      <img src="profile.jpg" alt="photo de profil" />
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV de Taha Allay, développeur informatique spécialisé en développement web Full Stack.">
+    <title>CV - Taha Allay | Développeur Informatique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-      <h1>Taha Allay</h1>
-      <p class="titre">Developpeur Web Full Stack</p>
+<body>
+    <div class="cv">
 
-      <h2>Contact</h2>
-      <ul>
-        <li>
-          <a href="mailto:tahaallay123@gmail.com">tahaallay123@gmail.com</a>
-        </li>
-        <li><a href="tele:0676892376">0676892376</a></li>
-        <li>Hay si Lakhder Rue B 49 Nr 36</li>
-      </ul>
-    </header>
-    <main>
-      <section>
-        <h2>Profil</h2>
-        <h2>Formation</h2>
-        <article>
-          <h3>
-            DTS developpment digital option Web Full Stack |
-            <time datetime="2024-2026">2024-2026</time>
-          </h3>
-        </article>
-        <article>
-          <h3>
-            BAC SVT |
-            <time datetime="2019">2019</time>
-          </h3>
-        </article>
-        <article>
-          <h3>
-            DTS en infirmier en anesthesie et reanimation |
-            <time datetime="2023">2023</time>
-          </h3>
-        </article>
-        <h2>Experiences</h2>
+        <header class="cv__entete">
+            <img
+                class="cv__photo"
+                src="photo.png"
+                alt="Photo de profil"
+                width="150"
+                height="150"
+            >
 
-        <article>
-          <h3>
-            Stage chez Novilis |
-            <time datetime="2025-04-01">2025-04-01</time>
-          </h3>
-        </article>
-        <article>
-          <h3>
-            Stage au centre des formation et des rencontres Oujda |
-            <time datetime="2025-05-01">2025-05-01</time>
-          </h3>
-        </article>
-        <h2>Competences</h2>
-        <ul>
-          <li>Html</li>
-          <li>Css</li>
-          <li>Javascript</li>
-          <li>Bootstrap</li>
-          <li>Tailwindcss</li>
-          <li>C</li>
-          <li>NextJs</li>
-          <li>Node JS</li>
-          <li>Git</li>
-          <li>Github</li>
-          <li>Gitlab</li>
-          <li>Jira</li>
-          <li>Php</li>
-          <li>Laravel</li>
-          <li>React</li>
-        </ul>
-        <h2>Langues</h2>
-      </section>
-    </main>
+            <div class="cv__identite">
+                <h1>Taha Allay</h1>
+                <p class="cv__titre">Développeur Informatique</p>
+                <p>Développement Digital - Option Web Full Stack</p>
+            </div>
+        </header>
 
-    <footer>
-      <a href="/">Linkdin</a>
-      <br />
-      <a href="/">Github</a>
-    </footer>
-  </body>
+        <nav class="cv__navigation" aria-label="Coordonnées">
+            <ul class="cv__coordonnees">
+                <li>
+                    <a href="mailto:tahaallay123@gmail.com">
+                        tahaallay123@gmail.com
+                    </a>
+                </li>
+                <li>
+                    <a href="tel:+212676892376">
+                        +212 676 89 23 76
+                    </a>
+                </li>
+                <li>RTE SD MAAFA LOTS MOSTAKBAL N 22</li>
+                <li><a href="https://github.com/titollay">https://github.com/titollay</a> </li>
+            </ul>
+        </nav>
+
+        <main class="cv__contenu">
+
+            <section class="profil">
+                <h2>Profil</h2>
+                <p>
+                    Développeur informatique spécialisé en développement
+                    web Full Stack. Je possède des compétences en création
+                    d'applications web, développement frontend et backend,
+                    gestion des bases de données et intégration des API.
+                    Motivé, sérieux et autonome, je souhaite développer
+                    mes compétences et participer à des projets innovants.
+                </p>
+            </section>
+
+            <section class="formation">
+                <h2>Formation</h2>
+
+                <article class="formation__item">
+                    <h3>Diplôme de Technicien Spécialisé en Développement Digital</h3>
+                    <p>Option Web Full Stack - OFPPT / ISTA Oujda</p>
+                    <time datetime="2024">2024</time> -
+                    <time datetime="2026">2026</time>
+                    <p>Moyenne générale : 16,06/20</p>
+                </article>
+
+                <article class="formation__item">
+                    <h3>Formation en Infirmier en Anesthésie et Réanimation</h3>
+                    <p>2023</p>
+                </article>
+
+                <article class="formation__item">
+                    <h3>Baccalauréat Sciences de la Vie et de la Terre</h3>
+                    <p>2019 - Mention Assez Bien</p>
+                </article>
+            </section>
+
+            <section class="experiences">
+                <h2>Expériences &amp; Projets</h2>
+
+                <article class="experiences__item">
+                    <h3>MYCVForge - Créateur de CV avec intelligence artificielle</h3>
+                    <p>
+                        Développement d'une application web permettant
+                        de créer des CV optimisés pour les systèmes ATS.
+                    </p>
+                    <ul>
+                        <li>Next.js et React</li>
+                        <li>Prisma et PostgreSQL</li>
+                        <li>Intégration d'une API d'intelligence artificielle</li>
+                    </ul>
+                    <time datetime="2026-05">Mai 2026</time>
+                </article>
+
+                <article class="experiences__item">
+                    <h3>CRFR - Application de gestion</h3>
+                    <p>
+                        Développement d'une API REST pour la gestion
+                        des utilisateurs et des rôles.
+                    </p>
+                    <ul>
+                        <li>Laravel 12</li>
+                        <li>PHP et MySQL</li>
+                        <li>Laravel Sanctum</li>
+                    </ul>
+                    <time datetime="2026-04">Avril 2026</time>
+                </article>
+
+                <article class="experiences__item">
+                    <h3>AnalyseMed - Analyse de documents médicaux</h3>
+                    <p>
+                        Développement d'un système de reconnaissance
+                        et d'analyse de documents médicaux avec OCR.
+                    </p>
+                    <ul>
+                        <li>JavaScript et Tesseract.js</li>
+                        <li>Python et FastAPI</li>
+                        <li>Intelligence artificielle</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="competences">
+                <h2>Compétences</h2>
+
+                <ul class="competences__liste">
+                    <li class="competences__item">HTML5</li>
+                    <li class="competences__item">CSS3</li>
+                    <li class="competences__item">JavaScript</li>
+                    <li class="competences__item">React</li>
+                    <li class="competences__item">Next.js</li>
+                    <li class="competences__item">Node.js</li>
+                    <li class="competences__item">PHP</li>
+                    <li class="competences__item">Laravel</li>
+                    <li class="competences__item">Python</li>
+                    <li class="competences__item">MySQL</li>
+                    <li class="competences__item">PostgreSQL</li>
+                    <li class="competences__item">Git et GitHub</li>
+                    <li class="competences__item">API REST</li>
+                </ul>
+            </section>
+
+            <section class="langues">
+                <h2>Langues</h2>
+                <ul>
+                    <li>Arabe : langue maternelle</li>
+                    <li>Français : niveau intermédiaire</li>
+                    <li>Anglais : niveau intermédiaire</li>
+                </ul>
+            </section>
+
+        </main>
+
+        <footer class="cv__footer">
+            <p>Retrouvez-moi sur :</p>
+            <ul>
+                <li>
+                    <a href="https://github.com/titollay" target="_blank"
+                       rel="noopener noreferrer">GitHub</a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/" target="_blank"
+                       rel="noopener noreferrer">LinkedIn</a>
+                </li>
+            </ul>
+            <p>&copy; 2026 Taha Allay - Tous droits réservés.</p>
+        </footer>
+
+    </div>
+</body>
 </html>
