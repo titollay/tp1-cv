@@ -87,8 +87,8 @@ body {
 }
 
 .cv__photo {
-    width: 9rem;
-    height: 9rem;
+    width: 12rem;
+    height: 12rem;
     object-fit: cover;
     border-radius: 50%;
      border: 3px solid var(--couleur-bordure);

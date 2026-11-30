@@ -76,13 +76,13 @@
                 </article>
 
                 <article class="formation__item">
-                    <h3>Formation en Infirmier en Anesthésie et Réanimation</h3>
+                    <h3>Diplôme de Technicien Spécialisé en Infirmier en Anesthésie et Réanimation</h3>
                     <p>2023</p>
                 </article>
 
                 <article class="formation__item">
                     <h3>Baccalauréat Sciences de la Vie et de la Terre</h3>
-                    <p>2019 - Mention Assez Bien</p>
+                    <p>2019</p>
                 </article>
             </section>
 
@@ -187,14 +187,14 @@
     <script>
     const themeButton = document.querySelector("#theme-toggle");
 
-    // Récupérer le thème enregistré
+   
     const savedTheme = localStorage.getItem("theme");
 
     if (savedTheme === "dark") {
         document.documentElement.dataset.theme = "dark";
     }
 
-    // Mettre à jour le bouton
+  
     function updateButton() {
         const isDark =
             document.documentElement.dataset.theme === "dark";
@@ -208,7 +208,7 @@
 
     updateButton();
 
-    // Changer le thème
+   
     themeButton.addEventListener("click", function () {
         const isDark =
             document.documentElement.dataset.theme === "dark";
